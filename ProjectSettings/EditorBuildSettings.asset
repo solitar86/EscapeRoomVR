@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/OLD/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/EscapeRoomVR_03.unity
+    guid: be32771c8c79b2a47959530db01a0cb7
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 6d764bc437f1642468cb5c5c1ab9a7a1, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
